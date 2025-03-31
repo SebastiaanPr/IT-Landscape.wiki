@@ -2,6 +2,8 @@
 
 Docker is Open Source platform gemaakt voor softwareontwikkelaars en systeembeheerders. Docker maakt gebruik van containertechnologie dat het ontwikkelen, verpakken en distribueren van applicaties gemakkelijker maakt. Een Docker container kan je vergelijken met een virtuele machine (VM) maar verschillen fundamenteel in wat ze zijn. We kunnen een VM zien als een virtuele computer, je kan er namelijk alles mee doen wat je met je gewone computer zou doen. de VM gaat de hardware van je apparaat lenen en dan gebruiken om dan een eigen versie te maken van een computer. Een van de grootte verschillen tussen een VM en een container is dat de VM een eigen besturingssysteem (OS) heeft terwijl een container dat niet heeft. Een container is een standalone uitvoerbare eenheid die alles bevat wat een applicatie nodig heeft om te draaien. Ze zijn niet afhankelijk van een besturingssysteem wat hun dus zeer flexibel maakt.
 
+[Image](https://github.com/user-attachments/assets/6d39964d-ec59-4fe5-a21c-9fe14b1e6fbb)
+
 # Waarom het gebruik van Docker
 
 Een van de redenen waarom Docker word gebruikt is voor de inconsistentie tegen te gaan dat zich afspeelt tussen de ontwikkel-,test- en productieomgeving. Zoals eerder aangehaald is een container een soort pakje dat alles bevat wat een app nodig heeft. Een container werkt ook op alle systemen. De combinatie van die twee zorgt dus dat het mooi uniform is dat maakt dus dat je problemen zoals "It works on my device" kunt tegengaan. Zoals eerder ook gezegd gebruikt de container de OS van de host waardoor het ook een pak efficiënter is met de middelen van een computer (ram geheugen, etc.). Containers zijn bovendien ook makkelijk verplaatsbaar wat het dus ook handig maakt voor het delen van projecten.
