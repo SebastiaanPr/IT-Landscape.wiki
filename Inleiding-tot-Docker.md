@@ -14,8 +14,14 @@ Doordat VMs allemaal hun eigen OS nodig hadden en ook een redelijke opstarttijd 
 
 De eerste grondlegger voor de container was Chroot in Linux een Unix commando dat er voor zorgde dat je bepaalde processen een deel te geven van je filesysteem, dus je kon een proces starten en het en folder geven en het kan enkel aan die folder. Dit was de eerste vorm van isolatie. 
 
+Vervolgens kwam FreeBSD die ook de mogelijk gaf een processen en netwerk middelen te isoloren in de vorm van jails. In 2006 ;wam een van de grootste stappen voor containers namelijk de "process containers". door de Linux functie Cgroups gemaakt door een ingeneur bij google. Cgroups is was een unfified interface voor het controlleren van processen tot visualisatie op besturingsysteemniveau. Het zorgde ervoor dat je de middelen van processen kon limiteren, processen prioriteiten geven over andere, je kon goed zien welke groepen het meeste middelen gebruikte en je kon groepen bevriezen, controlepunten zetten en opnieuw opstarten.
+
+In 2008 kwam de tool genaamt de LXC of Linux Containers voor het maken en combineren van de Kernel's cgroups en support van geisoleerde namespaces (zone die bestaat uit namen, technische termen en woorden). LXC gaf een gemakkelijke manier om de Kernel (hoogste niveua van systeembeheer van een apparaat) functies te beruiken door een configuratie bestand en een CLI (command prompt) commando. En dat brengt ons tot Docker met LXC en wat docket nu is.
 
 # Docker in het heden
+
+Docker word vooral gebruikt door softwareontwikkelaars. De huidige toepassing is dat ontwikkelaars er software en bijhorende onderdelen gemakkelijk kan verpakken door gestandaardiseerde Docker-Images. Ze kunnen gemakkelijk gedeeld worden en kunnen ook gebruikt worden op meeste OS systemen. Het gebruik van containerisatie zorgt erook voor dat ontwikkelaars gemakkelijker kunnen samenwerken maar ook testen. Bovendien zijn ze ook makkelijk om uitebreiden.
+
 
 # Bronnen 
 ## Wat is Docker:
@@ -39,6 +45,9 @@ https://nl.wikipedia.org/wiki/Docker_(software)
 https://www.lenovo.com/us/en/glossary/what-is-chroot/orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AfmBOorDRUCTBGv51V6SWPzKyJDi9HkEmUwlbbOx4vwbfQUmrnkkWFvm
 
 https://erzeghi.medium.com/yet-another-brief-history-of-container-d-2962eac9679e
+
+# Docker in het heden
+https://www.workingtalent.nl/wat-is-docker
 
 
 
