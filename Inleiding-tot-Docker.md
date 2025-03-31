@@ -20,9 +20,13 @@ De eerste grondlegger voor de container was Chroot in Linux een Unix commando da
 # Bronnen 
 ## Wat is Docker:
 https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/
+
 https://www.combell.com/nl/blog/wat-is-docker/
+
 https://www.oracle.com/nl/cloud/cloud-native/container-registry/what-is-docker/
+
 https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined
+
 https://azure.microsoft.com/nl-nl/resources/cloud-computing-dictionary/what-is-a-virtual-machine#:~:text=Een%20virtuele%20machine%2C%20vaak%20kortweg,nodig%20verbinding%20maken%20met%20internet.
 
 ## Waarom het gebruik van Docker
@@ -31,7 +35,9 @@ https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitle
 
 ## Historische Context
 https://nl.wikipedia.org/wiki/Docker_(software)
-https://www.lenovo.com/us/en/glossary/what-is-chroot/?orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AfmBOorDRUCTBGv51V6SWPzKyJDi9HkEmUwlbbOx4vwbfQUmrnkkWFvm
+
+https://www.lenovo.com/us/en/glossary/what-is-chroot/orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AfmBOorDRUCTBGv51V6SWPzKyJDi9HkEmUwlbbOx4vwbfQUmrnkkWFvm
+
 https://erzeghi.medium.com/yet-another-brief-history-of-container-d-2962eac9679e
 
 
