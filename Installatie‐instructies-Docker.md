@@ -11,9 +11,15 @@ Wacht tot de download compleet is.
 
 # Stap 2
 
-Wanneer Het bestand gedownload is open het bestand u krijgt dan 2 pop-ups en druk voor allebij op ja. 
+Wanneer Het bestand gedownload is open het bestand u krijgt dan een pop-up, druk op ja. 
 
 # Stap 3
+
+Daarna krijg je de keuze om een desktop short cut aan te maken, indien je eentje wilt zorg dat het vakje links een vinkje heeft, indien je
+geen short cut wilt laat het vakje leeg en druk vervolgens op ok.
+
+Docker zal nu zijn bestanden beginnen uitpakken, wacht tot dit gedaan is. 
+
 # Stap 4
 # Stap 5
 # Stap 6
