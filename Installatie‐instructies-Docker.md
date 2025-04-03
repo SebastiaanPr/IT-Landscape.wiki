@@ -37,12 +37,31 @@ Als uw computer opnieuw is opgestart dan zal u een scherm krijgen voor de Servic
 
 # Stap 6
 
+Download het Windows subsysteem voor Linux dat u zou krijgen in een opdrachten prompt, 
+druk enter om de download te starten en wacht tot de download klaar is.
+
+![Image](https://github.com/user-attachments/assets/dbaadd58-e46f-45b0-b04c-cd26248a4bfa)
+
+# Stap 7
+
 Vervolgens krijgt u de optie voor welke instellingen je wilt. Ik raad aan om de recommanded settings te gebruiken.
-druk vervolgens op finish
+druk vervolgens op finish. Als de download gedaan is kan je het venster sluiten.
 
 ![Image](https://github.com/user-attachments/assets/b48757b0-134d-486b-9112-e5145202c28d)
 
-# Stap 7
 # Stap 8
+
+U zal dan een de optie hebben om in te loggen druk op create an account of een van de andere buttons om een account te maken.
+
+![Image](https://github.com/user-attachments/assets/f5a8a057-175a-4107-a010-81fafdecbbd2)
+
+Log in en vul de survey in.
+
+U heeft nu Docker geïnstalleerd.
+
 # Stap 9
-# Stap 10
+
+Om te testen of dat het werkt open een opdrachten prompt en voor volgend commando uit.
+docker run -dp 80:80 docker/getting-started
+
+ 
