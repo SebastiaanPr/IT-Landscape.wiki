@@ -63,5 +63,13 @@ U heeft nu Docker geïnstalleerd.
 
 Om te testen of dat het werkt open een opdrachten prompt en voor volgend commando uit.
 docker run -dp 80:80 docker/getting-started
+wacht tot het commando klaar is met runnen.
 
- 
+![Image](https://github.com/user-attachments/assets/8461ba76-d4be-4938-8920-465af2e27600)
+
+Als het commando klaar is met runnen op je browser naar keuzen en suft naar http://localhost
+u zal dan verschijnen in volgend scherm. 
+
+![Image](https://github.com/user-attachments/assets/14eb6a98-04cf-4559-b830-1ae89148011e)
+
+Dit wilt zeggen dat Docker succesvol is geïnstalleerd.
