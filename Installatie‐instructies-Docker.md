@@ -20,7 +20,7 @@ geen short cut wilt laat het vakje leeg en druk vervolgens op ok.
 
 Docker zal nu zijn bestanden beginnen uitpakken, wacht tot dit gedaan is. 
 
-![Image](https://github.com5-2a31-4631-b974-cb7705b5b5d8)/user-attachments/assets/1d2b1dd
+![Image](https://github.com/user-attachments/assets/8a2821cf-fb92-4555-a61e-369a14301fc2)
 
 # Stap 4
 
@@ -30,7 +30,18 @@ wijzigingen uitvoeren.
 ![Image](https://github.com/user-attachments/assets/c375efb4-d823-403c-8c6e-98e99d3ad76f) 
 
 # Stap 5
+
+Als uw computer opnieuw is opgestart dan zal u een scherm krijgen voor de Service Agreement. Druk op accepteren.
+
+![Image](https://github.com/user-attachments/assets/306cedf9-6763-4b14-a859-67fb1904ec6f)
+
 # Stap 6
+
+Vervolgens krijgt u de optie voor welke instellingen je wilt. Ik raad aan om de recommanded settings te gebruiken.
+druk vervolgens op finish
+
+![Image](https://github.com/user-attachments/assets/b48757b0-134d-486b-9112-e5145202c28d)
+
 # Stap 7
 # Stap 8
 # Stap 9
