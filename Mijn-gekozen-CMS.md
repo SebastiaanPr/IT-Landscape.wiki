@@ -2,3 +2,6 @@
 
 # Waarom heb ik gekozen voor deze CMS
 
+# Kernconcepten
+
+
