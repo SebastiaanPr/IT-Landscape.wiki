@@ -39,6 +39,22 @@ Nu ziet u dat de container een willekeurige naam heeft. Dat is niet zo handig wi
 
 ![Image](https://github.com/user-attachments/assets/a68d496b-d10c-49f0-ac39-123b0c5723e6)
 
+De docker run komt een heel aantal opties 1 van deze opties is de docker run -d/--detach. DIt zorgt ervoor dat je de output niet te zien krijgt in de terminal. Word vaak gebruikt voor containers die in de achtergrond lopen.
+
+Met -d optie:
+
+![Image](https://github.com/user-attachments/assets/18307e0b-8754-456f-b8b3-7ff1fec32c5a)
+
+Zonder -d optie:
+
+![Image](https://github.com/user-attachments/assets/a4b6cf5c-f00b-4616-adef-937617f49c53)
+
+Ook bestaat er een tegengestelde optie namelijk de optie -it dit maakt het zodat de container word gekoppeld aan een terminal zodat je interactief mee aan de slag kan gaan. 
+
+![image](https://github.com/user-attachments/assets/619ea3d7-5c09-4da2-958b-b5dd7bd50ab8)
+
+Het laatste stuk van de command /bin/bash is voor de container te koppelen aan een cmd en niet aan een shell (/bin/sh).
+
 ## Docker stop
 
 Als je de container wilt stop zetten dan kan je het commando docker stop <my_contaiener> runnen om de container te stoppen.
@@ -61,8 +77,11 @@ Natuurlijk wil je net elke keer een nieuwe container maken als je begint met wer
 
 ![Image](https://github.com/user-attachments/assets/0323540a-fe71-4b2b-a2dc-fab2739417cc)
 
+Handige optie bij het starten van een container is docker start -a/--attach. Door de attach optie te gebruiken geef je mee aan docker dat je de terminals standaard input, output en errors interactief wilt kunnen zien.
 
+De tweede handige optie is docker run -i/--interactive. Dit start de bestaande container en koppelt het aan de terminal. Dit is handig als je terug werk wilt voort doen in dezelfde omgeving, ook kan je zo gemakkelijker je terminal loggen.
 
+## 
 
 # Bronnen
 ## Dockerbuild
@@ -76,6 +95,8 @@ Natuurlijk wil je net elke keer een nieuwe container maken als je begint met wer
 
 ## Docker start 
 [docker container start](https://docs.docker.com/reference/cli/docker/container/start/)
+[docker container attach](https://docs.docker.com/reference/cli/docker/container/attach/)
+
 
 
 
