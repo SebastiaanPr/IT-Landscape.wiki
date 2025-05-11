@@ -12,3 +12,13 @@
 * [Docker compose](https://github.com/SebastiaanPr/IT-Landscape/wiki/Docker-Compose)
 
 # CMS
+
+* [Mijn gekozen CMS](https://github.com/SebastiaanPr/IT-Landscape/wiki/Mijn-gekozen-CMS)
+* [Opstart-instructie Drupal](https://github.com/SebastiaanPr/IT-Landscape/wiki/Opstart-instructie-Drupal)
+* [mijn CV pagina](https://github.com/SebastiaanPr/IT-Landscape/wiki/Mijn-CV-pagina) 
+
+# MongoDB
+
+* [inleiding tot MongoDB](https://github.com/SebastiaanPr/IT-Landscape/wiki/Wat-is-MongoDB%3F)
+* [Installatie gids MongoDB](https://github.com/SebastiaanPr/IT-Landscape/wiki/Installatie-gids-MongoDB)
+* [Beheer](https://github.com/SebastiaanPr/IT-Landscape/wiki/Hoe-beheer-je-een-MongoDB)
