@@ -28,4 +28,6 @@ Ten slotte is er nog het attribuut volumes dat zorgt ervoor dat gegevens kunnen 
 # Bronnen
 
 [Waarvoor dient Docker Compose](https://spacelift.io/blog/docker-compose)
-
+[Docker docs compose-file](https://docs.docker.com/reference/compose-file/services/)
+[Docker-minecraft-server](https://docker-minecraft-server.readthedocs.io/en/latest/)
+[reverence dockerCompose  ](https://github.com/docker/awesome-compose/tree/master/minecraft)
