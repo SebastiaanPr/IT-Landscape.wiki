@@ -8,6 +8,17 @@ Veel software tegenwoordig gebruiken meerdere services die allemaal hun eigen af
 
 # Voorbeeld
 
+Voor het voorbeeld ga ik een Docker Compose gebruiken voor het maken en starten van een Minecraft server. 
+
+![image](https://github.com/user-attachments/assets/2441d040-63b1-4b2c-943c-10243d31adfe)
+
+De Docker-Compose.yml begint met het element services. Services is een top-level element dat elke Compose file moet hebben. Het dient als een map waar service namen in worden gedefinieerd. Het volgende is de service definition of de naam van de service in dit geval Minecraft. Dit gaat de configuratie toepassen van elke service container. 
+
+Dan komt het eerste werkelijke element van de service in dit geval image. Image specifieert welke image de container moet gebruiken om te starten. Gevold door image is Container_name. Heel gemakkelijk dit geeft een naam aan de container die gemaakt word namelijk Sebastiaan_server. 
+
+Ports is het volgende element in de rij. Ports definieert de port mapping tussen het toestel van de beheerder en de container
+
+
 # Bronnen
 
 [Waarvoor dient Docker Compose](https://spacelift.io/blog/docker-compose)
