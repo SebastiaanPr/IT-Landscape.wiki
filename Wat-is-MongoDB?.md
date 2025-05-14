@@ -17,7 +17,9 @@ Een populaire toepassing van MongoDB is binnen e-commerce doordat het gemakkelij
 
 # Bronnen
 [Wat is een SQL-database](https://azure.microsoft.com/nl-nl/resources/cloud-computing-dictionary/what-is-sql-database#:~:text=Definitie%20van%20SQL-databases,met%20die%20van%20een%20spreadsheet.)
+
 [how to use mongodb in ecommerce](https://grandnode.com/how-to-use-mongodb-in-ecommerce)
+
 [is mongodb good for e-commerce](https://dev.to/mazharamin/is-mongodb-good-for-e-commerce-pros-cons-faqs-1mo8)
 
 
