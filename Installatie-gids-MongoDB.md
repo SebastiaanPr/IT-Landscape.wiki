@@ -37,6 +37,8 @@ mongosh is de naam van de container waar het commando in word uitgevoerd.
 --authenticationDatabase gaat de rol van de gebruiker meegeven. 
 mongodb:27017 gaat zeggen waar hij de database moet aanspreken.
 
+![image](https://github.com/user-attachments/assets/aa40992b-977d-4247-8a99-e4ed8ef8a0cc)
+
 
 # Bronnen
 
