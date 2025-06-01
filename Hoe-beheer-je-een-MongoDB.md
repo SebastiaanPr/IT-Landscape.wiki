@@ -1,6 +1,6 @@
 # Basisbeheeracties
 
-In dit hoofdstuk gaan we wat basis beheer acties zien voor MongoDB met behulp van Mongosh en de opdrachtprompt. Je zult zien hoe je back-ups en replica's kunt maken. Hoe je een gebruiker met rechten kan toevoegen.
+In dit hoofdstuk gaan we wat basis beheer acties zien voor MongoDB met behulp van Mongosh en de opdrachtprompt. Je zult zien hoe je back-ups en replica's kunt maken.
 
 ## Context
 Voor dit hoofdstuk gaat er worden gewerkt in de admin database in een collection genaamd test met daarin een aantal mensen in met hun persoonlijke informatie.
