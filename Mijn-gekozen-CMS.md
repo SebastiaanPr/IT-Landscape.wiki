@@ -12,4 +12,13 @@ Ik heb gekozen voor Drupal omdat het de CMS was die mij het meeste aansprak van 
 
 # Kernconcepten
 
+## de onderliggende stack van Drupal
+
+Voor een Drupal-site te laten werken heb je een kleine software stack nodig. De eerste soort software dat Drupal nodig heeft om te werken is server software zoals apache. De 2e soort software dat Drupal nodig heeft is Databasesoftware voor het bijhouden van data zoals een MariaDB en ten sloten is er ook PHP-interpretatiesoftware nodig. Dit is nodig omdat PHP de programmeertaal is die achter Drupal steekt.
+
+## Populaire websites die Drupal gerbuiken
+
+# Bronnen
+
+[Overzicht van Drupal](https://www-drupal-org.translate.goog/docs/getting-started/understanding-drupal/overview-of-drupal?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=rq#:~:text=Database%20software,in%20the%20PHP%20programming%20language.))
 
