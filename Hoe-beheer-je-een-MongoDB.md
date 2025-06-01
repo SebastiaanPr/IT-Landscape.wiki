@@ -7,4 +7,8 @@ Voor dit hoofdstuk gaat er worden gewerkt in de admin database in een collection
 
 # Back-ups & replica's
 
-Voor het maken van back-ups gaan we gebruik maken van mongodump. mongodump gaat een binaire export maken van de inhoud van een database. 
+Voor het maken van back-ups gaan we gebruik maken van mongodump. Mongodump gaat een binaire export maken van de inhoud van een database. 
+
+![image](https://github.com/user-attachments/assets/ab8cc9ae-d2a6-4b0c-9074-5a7d010527fb)
+
+zoals te zien op de afbeelding worden er na het uitvoeren van het commando back-ups gemaakt van de admin database. Er zijn nu exports gemaakt of dumps, als je dan deze dumps wilt herstellen dan moet je gebruik maken van mongorestore. 
