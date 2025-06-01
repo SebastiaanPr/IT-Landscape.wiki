@@ -22,3 +22,6 @@
 * [inleiding tot MongoDB](https://github.com/SebastiaanPr/IT-Landscape/wiki/Wat-is-MongoDB%3F)
 * [Installatie gids MongoDB](https://github.com/SebastiaanPr/IT-Landscape/wiki/Installatie-gids-MongoDB)
 * [Beheer](https://github.com/SebastiaanPr/IT-Landscape/wiki/Hoe-beheer-je-een-MongoDB)
+
+# CI/CD
+ 
