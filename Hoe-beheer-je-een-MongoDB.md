@@ -40,4 +40,6 @@ Je hoort dit te zien.
 
 [herstellen van backups](https://www.mongodb.com/docs/database-tools/mongorestore/)
 
+[Replica's](https://www.mongodb.com/resources/products/capabilities/replication)
+
 
