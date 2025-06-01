@@ -12,3 +12,7 @@ Voor het maken van back-ups gaan we gebruik maken van mongodump. Mongodump gaat 
 ![image](https://github.com/user-attachments/assets/ab8cc9ae-d2a6-4b0c-9074-5a7d010527fb)
 
 zoals te zien op de afbeelding worden er na het uitvoeren van het commando back-ups gemaakt van de admin database. Er zijn nu exports gemaakt of dumps, als je dan deze dumps wilt herstellen dan moet je gebruik maken van mongorestore. 
+
+![image](https://github.com/user-attachments/assets/ea57b63f-ecb1-4e36-8b34-04f9a8d7f5bd)
+
+
